@@ -1,0 +1,22 @@
+total nonautomatic pairs 180348126187 failures 0
+decade 10^0..10^1: pairs 3, longest block k=3 (x=8)
+decade 10^1..10^2: pairs 112, longest block k=7 (x=90)
+decade 10^2..10^3: pairs 2593, longest block k=19 (x=888)
+decade 10^3..10^4: pairs 45649, longest block k=35 (x=9552)
+decade 10^4..10^5: pairs 641239, longest block k=71 (x=31398)
+decade 10^5..10^6: pairs 8408178, longest block k=113 (x=492114)
+decade 10^6..10^7: pairs 104303337, longest block k=153 (x=4652354)
+decade 10^7..10^8: pairs 1241437960, longest block k=219 (x=47326694)
+decade 10^8..10^9: pairs 14434485195, longest block k=281 (x=436273010)
+decade 10^9..10^10: pairs 164558801921, longest block k=353 (x=4302407360)
+min c over pairs with x in decade >= b:
+  x>=10^0: c_min=0.4650 at k=3 M=5 x=8
+  x>=10^1: c_min=0.5937 at k=5 M=13 x=24
+  x>=10^2: c_min=0.6027 at k=13 M=61 x=114
+  x>=10^3: c_min=0.8641 at k=33 M=677 x=1328
+  x>=10^4: c_min=1.1926 at k=15 M=379 x=48503
+  x>=10^5: c_min=1.5355 at k=85 M=77999 x=155922
+  x>=10^6: c_min=1.7543 at k=131 M=678659 x=1357202
+  x>=10^7: c_min=2.0247 at k=209 M=10415749 x=20831324
+  x>=10^8: c_min=2.3211 at k=221 M=61082471 x=122164748
+  x>=10^9: c_min=2.5848 at k=287 M=647134387 x=1294268492
